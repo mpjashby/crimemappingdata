@@ -1,5 +1,10 @@
 # Changelog
 
+## crimemappingdata 0.4.4
+
+- Added new `gulf_of_aden_piracy` dataset of pirate attacks in the Gulf
+  of Aden and associated `gulf_of_aden_boundary` dataset.
+
 ## crimemappingdata 0.4.3
 
 - Added new boundary data `tempe_character_areas` to be used with the

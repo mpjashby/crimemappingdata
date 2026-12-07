@@ -17,6 +17,7 @@ reference:
   - czechia_mcycle_thefts
   - downtown_homicides
   - glenrose_heights_homicides
+  - gulf_of_aden_piracy
   - hungerford_shootings
   - lancashire_asb
   - london_attacks
@@ -56,6 +57,7 @@ reference:
   - buenos_aires_subte_stations
   - cdmx_alcaldias
   - chicago_police_districts
+  - gulf_of_aden_boundary
   - japan_prefectures
   - lancashire_districts
   - lancashire_wards

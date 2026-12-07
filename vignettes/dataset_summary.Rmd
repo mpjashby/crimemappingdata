@@ -192,6 +192,23 @@ glenrose_heights_homicides_table |>
 The stand-alone versions of these datasets are available as both CSV and geopackage files.
 
 
+### `gulf_of_aden_piracy`
+
+```{r}
+data(gulf_of_aden_piracy, package = "crimemappingdata")
+```
+
+The dataset contains `r nrow(gulf_of_aden_piracy)` reported piracy incidents in the Gulf of Aden, including attempted attacks. The reports span 1994 to 2017. Students can use the dates and coordinates to compare the density of reported incidents across time periods, using `gulf_of_aden_boundary` as the study area.
+
+```{r}
+gulf_of_aden_piracy |>
+  head(10) |>
+  knitr::kable()
+```
+
+The stand-alone file is a gzip-compressed tab-separated values file (`.tsv.gz`).
+
+
 ### `hungerford_shootings`
 
 ```{r}
@@ -620,6 +637,23 @@ chicago_police_districts_head |>
 ```
 
 The stand-alone version of this dataset is a geopackage file.
+
+
+### `gulf_of_aden_boundary`
+
+```{r}
+data(gulf_of_aden_boundary, package = "crimemappingdata")
+```
+
+This simple features (SF) object contains the Gulf of Aden polygon used to select the reports in `gulf_of_aden_piracy`. The table shows the sea name and its Marine Regions identifier.
+
+```{r}
+gulf_of_aden_boundary |>
+  sf::st_drop_geometry() |>
+  knitr::kable()
+```
+
+The stand-alone file uses Geography Markup Language (`.gml`). When read with `sf::read_sf()`, its polygon column is called `geometryProperty`. In the packaged object, it is called `geometry`.
 
 
 ### `japan_prefectures`

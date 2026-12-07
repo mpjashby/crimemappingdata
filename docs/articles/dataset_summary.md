@@ -1,6 +1,6 @@
 # Summary of available datasets
 
-The `crimemappindata` package contains 57 datasets that are designed to
+The `crimemappindata` package contains 59 datasets that are designed to
 be used in teaching crime mapping and crime analysis more generally.
 There are several different types of data available:
 
@@ -192,6 +192,30 @@ using in plotting the points on a map.
 
 The stand-alone versions of these datasets are available as both CSV and
 geopackage files.
+
+### `gulf_of_aden_piracy`
+
+The dataset contains 388 reported piracy incidents in the Gulf of Aden,
+including attempted attacks. The reports span 1994 to 2017. Students can
+use the dates and coordinates to compare the density of reported
+incidents across time periods, using `gulf_of_aden_boundary` as the
+study area.
+
+| date       | longitude | latitude | attack_type | nearest_country | shore_dist_km |
+|:-----------|----------:|---------:|:------------|:----------------|--------------:|
+| 1994-02-10 |   43.1667 | 11.66667 | Hijacked    | DJI             |      6.285267 |
+| 1995-02-28 |   43.6167 | 11.58333 | Attempted   | SOM             |     26.346178 |
+| 1995-04-03 |   50.8100 | 12.14500 | Boarding    | SOM             |     17.294587 |
+| 1995-04-22 |   50.8000 | 12.15000 | Hijacked    | SOM             |     17.798672 |
+| 1995-04-28 |   50.7167 | 12.13333 | Attempted   | SOM             |     17.396661 |
+| 1995-05-03 |   51.0333 | 12.20000 | Attempted   | SOM             |     30.400643 |
+| 1995-05-03 |   50.8500 | 12.10000 | Attempted   | SOM             |     13.515961 |
+| 1995-05-12 |   43.4350 | 12.00720 | Hijacked    | DJI             |      4.654285 |
+| 1995-05-31 |   50.0833 | 12.01500 | Hijacked    | SOM             |     49.572216 |
+| 1995-05-31 |   50.0833 | 12.01500 | Hijacked    | SOM             |     49.572216 |
+
+The stand-alone file is a gzip-compressed tab-separated values file
+(`.tsv.gz`).
 
 ### `hungerford_shootings`
 
@@ -732,6 +756,22 @@ Department districts.
 | 5    | District 5  | \<SF polygon\> |
 
 The stand-alone version of this dataset is a geopackage file.
+
+### `gulf_of_aden_boundary`
+
+This simple features (SF) object contains the Gulf of Aden polygon used
+to select the reports in `gulf_of_aden_piracy`. The table shows the sea
+name and its Marine Regions identifier.
+
+| name         | mrgid |
+|:-------------|------:|
+| Gulf of Aden |  4265 |
+
+The stand-alone file uses Geography Markup Language (`.gml`). When read
+with
+[`sf::read_sf()`](https://r-spatial.github.io/sf/reference/st_read.html),
+its polygon column is called `geometryProperty`. In the packaged object,
+it is called `geometry`.
 
 ### `japan_prefectures`
 

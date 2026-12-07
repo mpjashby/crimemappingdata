@@ -44,64 +44,66 @@ World map showing the locations of the datasets included in the package.
 
 | Dataset | Description | Format |
 |:---|:---|:---|
-| [`aggravated_assaults`](https://pkgs.lesscrime.info/crimemappingdata/reference/aggravated_assaults.html) | Aggravated assaults in Austin in 2019 | `.xlsx` |
-| [`bronx_shootings`](https://pkgs.lesscrime.info/crimemappingdata/reference/bronx_shootings.html) | Shootings in the Bronx in 2019 | `.csv` |
-| [`buenos_aires_barrios`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_barrios.html) | Buenos Aires barrio boundaries | `.gpkg` |
-| [`buenos_aires_robbery`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_robbery.html) | Buenos Aires robberies in 2023 | `.csv` |
-| [`buenos_aires_subte_lines`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_subte_lines.html) | Buenos Aires Subte (metro) lines | `.gpkg` |
-| [`buenos_aires_subte_stations`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_subte_stations.html) | Buenos Aires Subte (metro) stations | `.gpkg` |
-| [`cdmx_alcaldias`](https://pkgs.lesscrime.info/crimemappingdata/reference/cdmx_alcaldias.html) | Alcaldías (boroughs) of Mexico City | `.gpkg` |
-| [`cdmx_car_jacking`](https://pkgs.lesscrime.info/crimemappingdata/reference/cdmx_car_jacking.html) | Car jackings in Mexico City | `.gpkg` |
-| [`chicago_aggravated_assaults`](https://pkgs.lesscrime.info/crimemappingdata/reference/chicago_aggravated_assaults.html) | Aggravated assaults in Chicago, 2010 to 2019 | `.csv.gz` |
-| [`chicago_police_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/chicago_police_districts.html) | Chicago Police Department Districts | `.kml` |
-| [`cincinnati_burglary`](https://pkgs.lesscrime.info/crimemappingdata/reference/cincinnati_burglary.html) | Burglaries in Cincinnati, 2016 to 2018 | `.csv.gz` |
-| [`czechia_collisions`](https://pkgs.lesscrime.info/crimemappingdata/reference/czechia_collisions.html) | Drink/drug-related traffic collisions in Czechia | `.gpkg` |
-| [`czechia_mcycle_thefts`](https://pkgs.lesscrime.info/crimemappingdata/reference/czechia_mcycle_thefts.html) | Motorcycle thefts in Czechia | `.gpkg` |
-| [`downtown_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/downtown_homicides.html) | Homicides in downtown Atlanta in 2019 | `.csv` |
-| [`downtown_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/downtown_homicides.html) | Homicides in downtown Atlanta in 2019 | `.gpkg` |
-| [`glenrose_heights_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/glenrose_heights_homicides.html) | Homicides in Glenrose Heights in 2019 | `.gpkg` |
-| [`glenrose_heights_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/glenrose_heights_homicides.html) | Homicides in Glenrose Heights in 2019 | `.csv` |
-| [`hungerford_shootings`](https://pkgs.lesscrime.info/crimemappingdata/reference/hungerford_shootings.html) | Shootings in the Hungerford Massacre | `.csv` |
-| [`japan_prefectures`](https://pkgs.lesscrime.info/crimemappingdata/reference/japan_prefectures.html) | Japanese prefecture boundaries, 2019 | `.gpkg` |
-| [`japan_violence_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/japan_violence_counts.html) | Counts of violent crime in Japan, 2012 | `.rds` |
-| [`lancashire_asb`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_asb.html) | Anti-social behaviour in Lancashire | `.tab` |
-| [`lancashire_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_districts.html) | Local authority districts of Lancashire | `.geojson` |
-| [`lancashire_ward_pop`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_ward_pop.html) | Lancashire ward population | `.xlsx` |
-| [`lancashire_wards`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_wards.html) | Local government wards of Lancashire | `.gpkg` |
-| [`london_attacks`](https://pkgs.lesscrime.info/crimemappingdata/reference/london_attacks.html) | Fatal terrorist attacks in London | `.csv` |
-| [`london_crimes`](https://pkgs.lesscrime.info/crimemappingdata/reference/london_crimes.html) | Crimes in London | `.zip` |
-| [`malaysia_violence_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/malaysia_violence_counts.html) | Violent crime counts in Malaysia, 2006 to 2017 | `.rds` |
-| [`medellin_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/medellin_homicides.html) | Medellin homicides | `.csv` |
-| [`medellin_metro_lines`](https://pkgs.lesscrime.info/crimemappingdata/reference/medellin_metro_lines.html) | Metro and cable-car lines in Medellin | `.zip` |
-| [`medellin_metro_stns`](https://pkgs.lesscrime.info/crimemappingdata/reference/medellin_metro_stns.html) | Metro and cable-car stations in Medellin | `.csv` |
-| [`montreal_mefait`](https://pkgs.lesscrime.info/crimemappingdata/reference/montreal_mefait.html) | Damage to property in Montreal, 2016 to 2025 | `.csv.gz` |
-| [`northants_burglary_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/northants_burglary_counts.html) | Counts of burglary in Northamptonshire in 2020 | `.rds` |
-| [`northumbria_asb`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_asb.html) | Anti-social behaviour in Northumbria | `.tab` |
-| [`northumbria_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_districts.html) | Local authority districts of Northumbria | `.geojson` |
-| [`northumbria_ward_pop`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_ward_pop.html) | Northumbria ward population | `.xlsx` |
-| [`northumbria_wards`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_wards.html) | Local government wards of Northumbria | `.gpkg` |
-| [`nottingham_burglary`](https://pkgs.lesscrime.info/crimemappingdata/reference/nottingham_burglary.html) | Burglaries in Nottingham | `.csv.gz` |
-| [`nottingham_robbery`](https://pkgs.lesscrime.info/crimemappingdata/reference/nottingham_robbery.html) | Robberies in Nottingham | `.csv.gz` |
-| [`nottingham_wards`](https://pkgs.lesscrime.info/crimemappingdata/reference/nottingham_wards.html) | Local government wards of Nottingham | `.gpkg` |
-| [`nyc_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/nyc_homicides.html) | Homicides in New York City, 2016 to 2018 | `.csv` |
-| [`nyc_precincts`](https://pkgs.lesscrime.info/crimemappingdata/reference/nyc_precincts.html) | New York City Police precinct boundaries | `.gpkg` |
-| [`nyc_shootings`](https://pkgs.lesscrime.info/crimemappingdata/reference/nyc_shootings.html) | Shootings in New York City in 2019 | `.csv` |
-| [`poland_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/poland_population.html) | Population of Polish powiats, 2022–2024 | `.tsv` |
-| [`poland_powiat_boundaries`](https://pkgs.lesscrime.info/crimemappingdata/reference/poland_powiat_boundaries.html) | Polish powiat boundaries | `.gpkg` |
-| [`poland_property_crime_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/poland_property_crime_counts.html) | Property offences in Polish powiats, 2022–2024 | `.xlsx` |
-| [`qld_police_divisions`](https://pkgs.lesscrime.info/crimemappingdata/reference/qld_police_divisions.html) | Queensland Police Service division boundaries | `.gpkg` |
-| [`qld_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/qld_population.html) | Population of Queensland Police Service divisions | `.csv.gz` |
-| [`qld_stalking`](https://pkgs.lesscrime.info/crimemappingdata/reference/qld_stalking.html) | Stalking in Queensland from 2001 to 2022 | `.xlsx` |
-| [`retiro_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/retiro_homicides.html) | Retiro homicides in 2023 | `.csv` |
-| [`san_francisco_robbery`](https://pkgs.lesscrime.info/crimemappingdata/reference/san_francisco_robbery.html) | Personal robberies in San Francisco in 2019 | `.csv` |
-| [`sao_paulo_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/sao_paulo_homicides.html) | Homicides in the region of Sao Paulo | `.xlsx` |
-| [`sao_paulo_muni`](https://pkgs.lesscrime.info/crimemappingdata/reference/sao_paulo_muni.html) | Sao Paolo municipality boundaries | `.geojson` |
-| [`tempe_character_areas`](https://pkgs.lesscrime.info/crimemappingdata/reference/tempe_character_areas.html) | Character Area boundaries in Tempe, Arizona | `.gml` |
-| [`tempe_opioid_calls`](https://pkgs.lesscrime.info/crimemappingdata/reference/tempe_opioid_calls.html) | Calls to opioid overdoses in Tempe, Arizona | `.csv` |
-| [`uttar_pradesh_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_districts.html) | Districts of Uttar Pradesh | `.gpkg` |
-| [`uttar_pradesh_murders`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_murders.html) | Murders in Uttar Pradesh | `.csv` |
-| [`uttar_pradesh_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_population.html) | Population of districts in Uttar Pradesh | `.csv` |
-| [`vancouver_thefts`](https://pkgs.lesscrime.info/crimemappingdata/reference/vancouver_thefts.html) | Thefts in Vancouver in 2020 | `.csv.gz` |
+| [`aggravated_assaults`](https://pkgs.lesscrime.info/crimemappingdata/reference/aggravated_assaults.html) |  | `.xlsx` |
+| [`bronx_shootings`](https://pkgs.lesscrime.info/crimemappingdata/reference/bronx_shootings.html) |  | `.csv` |
+| [`buenos_aires_barrios`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_barrios.html) |  | `.gpkg` |
+| [`buenos_aires_robbery`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_robbery.html) |  | `.csv` |
+| [`buenos_aires_subte_lines`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_subte_lines.html) |  | `.gpkg` |
+| [`buenos_aires_subte_stations`](https://pkgs.lesscrime.info/crimemappingdata/reference/buenos_aires_subte_stations.html) |  | `.gpkg` |
+| [`cdmx_alcaldias`](https://pkgs.lesscrime.info/crimemappingdata/reference/cdmx_alcaldias.html) |  | `.gpkg` |
+| [`cdmx_car_jacking`](https://pkgs.lesscrime.info/crimemappingdata/reference/cdmx_car_jacking.html) |  | `.gpkg` |
+| [`chicago_aggravated_assaults`](https://pkgs.lesscrime.info/crimemappingdata/reference/chicago_aggravated_assaults.html) |  | `.csv.gz` |
+| [`chicago_police_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/chicago_police_districts.html) |  | `.kml` |
+| [`cincinnati_burglary`](https://pkgs.lesscrime.info/crimemappingdata/reference/cincinnati_burglary.html) |  | `.csv.gz` |
+| [`czechia_collisions`](https://pkgs.lesscrime.info/crimemappingdata/reference/czechia_collisions.html) |  | `.gpkg` |
+| [`czechia_mcycle_thefts`](https://pkgs.lesscrime.info/crimemappingdata/reference/czechia_mcycle_thefts.html) |  | `.gpkg` |
+| [`downtown_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/downtown_homicides.html) |  | `.csv` |
+| [`downtown_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/downtown_homicides.html) |  | `.gpkg` |
+| [`glenrose_heights_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/glenrose_heights_homicides.html) |  | `.csv` |
+| [`glenrose_heights_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/glenrose_heights_homicides.html) |  | `.gpkg` |
+| [`gulf_of_aden_boundary`](https://pkgs.lesscrime.info/crimemappingdata/reference/gulf_of_aden_boundary.html) |  | `.gml` |
+| [`gulf_of_aden_piracy`](https://pkgs.lesscrime.info/crimemappingdata/reference/gulf_of_aden_piracy.html) |  | `.tsv.gz` |
+| [`hungerford_shootings`](https://pkgs.lesscrime.info/crimemappingdata/reference/hungerford_shootings.html) |  | `.csv` |
+| [`japan_prefectures`](https://pkgs.lesscrime.info/crimemappingdata/reference/japan_prefectures.html) |  | `.gpkg` |
+| [`japan_violence_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/japan_violence_counts.html) |  | `.rds` |
+| [`lancashire_asb`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_asb.html) |  | `.tab` |
+| [`lancashire_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_districts.html) |  | `.geojson` |
+| [`lancashire_ward_pop`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_ward_pop.html) |  | `.xlsx` |
+| [`lancashire_wards`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_wards.html) |  | `.gpkg` |
+| [`london_attacks`](https://pkgs.lesscrime.info/crimemappingdata/reference/london_attacks.html) |  | `.csv` |
+| [`london_crimes`](https://pkgs.lesscrime.info/crimemappingdata/reference/london_crimes.html) |  | `.zip` |
+| [`malaysia_violence_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/malaysia_violence_counts.html) |  | `.rds` |
+| [`medellin_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/medellin_homicides.html) |  | `.csv` |
+| [`medellin_metro_lines`](https://pkgs.lesscrime.info/crimemappingdata/reference/medellin_metro_lines.html) |  | `.zip` |
+| [`medellin_metro_stns`](https://pkgs.lesscrime.info/crimemappingdata/reference/medellin_metro_stns.html) |  | `.csv` |
+| [`montreal_mefait`](https://pkgs.lesscrime.info/crimemappingdata/reference/montreal_mefait.html) |  | `.csv.gz` |
+| [`northants_burglary_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/northants_burglary_counts.html) |  | `.rds` |
+| [`northumbria_asb`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_asb.html) |  | `.tab` |
+| [`northumbria_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_districts.html) |  | `.geojson` |
+| [`northumbria_ward_pop`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_ward_pop.html) |  | `.xlsx` |
+| [`northumbria_wards`](https://pkgs.lesscrime.info/crimemappingdata/reference/northumbria_wards.html) |  | `.gpkg` |
+| [`nottingham_burglary`](https://pkgs.lesscrime.info/crimemappingdata/reference/nottingham_burglary.html) |  | `.csv.gz` |
+| [`nottingham_robbery`](https://pkgs.lesscrime.info/crimemappingdata/reference/nottingham_robbery.html) |  | `.csv.gz` |
+| [`nottingham_wards`](https://pkgs.lesscrime.info/crimemappingdata/reference/nottingham_wards.html) |  | `.gpkg` |
+| [`nyc_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/nyc_homicides.html) |  | `.csv` |
+| [`nyc_precincts`](https://pkgs.lesscrime.info/crimemappingdata/reference/nyc_precincts.html) |  | `.gpkg` |
+| [`nyc_shootings`](https://pkgs.lesscrime.info/crimemappingdata/reference/nyc_shootings.html) |  | `.csv` |
+| [`poland_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/poland_population.html) |  | `.tsv` |
+| [`poland_powiat_boundaries`](https://pkgs.lesscrime.info/crimemappingdata/reference/poland_powiat_boundaries.html) |  | `.gpkg` |
+| [`poland_property_crime_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/poland_property_crime_counts.html) |  | `.xlsx` |
+| [`qld_police_divisions`](https://pkgs.lesscrime.info/crimemappingdata/reference/qld_police_divisions.html) |  | `.gpkg` |
+| [`qld_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/qld_population.html) |  | `.csv.gz` |
+| [`qld_stalking`](https://pkgs.lesscrime.info/crimemappingdata/reference/qld_stalking.html) |  | `.xlsx` |
+| [`retiro_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/retiro_homicides.html) |  | `.csv` |
+| [`san_francisco_robbery`](https://pkgs.lesscrime.info/crimemappingdata/reference/san_francisco_robbery.html) |  | `.csv` |
+| [`sao_paulo_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/sao_paulo_homicides.html) |  | `.xlsx` |
+| [`sao_paulo_muni`](https://pkgs.lesscrime.info/crimemappingdata/reference/sao_paulo_muni.html) |  | `.geojson` |
+| [`tempe_character_areas`](https://pkgs.lesscrime.info/crimemappingdata/reference/tempe_character_areas.html) |  | `.gml` |
+| [`tempe_opioid_calls`](https://pkgs.lesscrime.info/crimemappingdata/reference/tempe_opioid_calls.html) |  | `.csv` |
+| [`uttar_pradesh_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_districts.html) |  | `.gpkg` |
+| [`uttar_pradesh_murders`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_murders.html) |  | `.csv` |
+| [`uttar_pradesh_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_population.html) |  | `.csv` |
+| [`vancouver_thefts`](https://pkgs.lesscrime.info/crimemappingdata/reference/vancouver_thefts.html) |  | `.csv.gz` |
 
 Note that gzipped CSV files (with the file extension `.csv.gz`) can be
 opened using

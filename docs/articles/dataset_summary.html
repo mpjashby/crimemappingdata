@@ -20,7 +20,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">crimemappingdata</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.4.3</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.4.4</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -65,7 +65,7 @@
 
     
     
-<p>The <code>crimemappindata</code> package contains 57 datasets that
+<p>The <code>crimemappindata</code> package contains 59 datasets that
 are designed to be used in teaching crime mapping and crime analysis
 more generally. There are several different types of data available:</p>
 <ul>
@@ -869,6 +869,118 @@ WALK APARTMENTS<br>26 February @ 02:00</td>
 </table>
 <p>The stand-alone versions of these datasets are available as both CSV
 and geopackage files.</p>
+</div>
+<div class="section level3">
+<h3 id="gulf_of_aden_piracy">
+<code>gulf_of_aden_piracy</code><a class="anchor" aria-label="anchor" href="#gulf_of_aden_piracy"></a>
+</h3>
+<p>The dataset contains 388 reported piracy incidents in the Gulf of
+Aden, including attempted attacks. The reports span 1994 to 2017.
+Students can use the dates and coordinates to compare the density of
+reported incidents across time periods, using
+<code>gulf_of_aden_boundary</code> as the study area.</p>
+<table class="table">
+<colgroup>
+<col width="15%">
+<col width="13%">
+<col width="12%">
+<col width="16%">
+<col width="22%">
+<col width="19%">
+</colgroup>
+<thead><tr class="header">
+<th align="left">date</th>
+<th align="right">longitude</th>
+<th align="right">latitude</th>
+<th align="left">attack_type</th>
+<th align="left">nearest_country</th>
+<th align="right">shore_dist_km</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td align="left">1994-02-10</td>
+<td align="right">43.1667</td>
+<td align="right">11.66667</td>
+<td align="left">Hijacked</td>
+<td align="left">DJI</td>
+<td align="right">6.285267</td>
+</tr>
+<tr class="even">
+<td align="left">1995-02-28</td>
+<td align="right">43.6167</td>
+<td align="right">11.58333</td>
+<td align="left">Attempted</td>
+<td align="left">SOM</td>
+<td align="right">26.346178</td>
+</tr>
+<tr class="odd">
+<td align="left">1995-04-03</td>
+<td align="right">50.8100</td>
+<td align="right">12.14500</td>
+<td align="left">Boarding</td>
+<td align="left">SOM</td>
+<td align="right">17.294587</td>
+</tr>
+<tr class="even">
+<td align="left">1995-04-22</td>
+<td align="right">50.8000</td>
+<td align="right">12.15000</td>
+<td align="left">Hijacked</td>
+<td align="left">SOM</td>
+<td align="right">17.798672</td>
+</tr>
+<tr class="odd">
+<td align="left">1995-04-28</td>
+<td align="right">50.7167</td>
+<td align="right">12.13333</td>
+<td align="left">Attempted</td>
+<td align="left">SOM</td>
+<td align="right">17.396661</td>
+</tr>
+<tr class="even">
+<td align="left">1995-05-03</td>
+<td align="right">51.0333</td>
+<td align="right">12.20000</td>
+<td align="left">Attempted</td>
+<td align="left">SOM</td>
+<td align="right">30.400643</td>
+</tr>
+<tr class="odd">
+<td align="left">1995-05-03</td>
+<td align="right">50.8500</td>
+<td align="right">12.10000</td>
+<td align="left">Attempted</td>
+<td align="left">SOM</td>
+<td align="right">13.515961</td>
+</tr>
+<tr class="even">
+<td align="left">1995-05-12</td>
+<td align="right">43.4350</td>
+<td align="right">12.00720</td>
+<td align="left">Hijacked</td>
+<td align="left">DJI</td>
+<td align="right">4.654285</td>
+</tr>
+<tr class="odd">
+<td align="left">1995-05-31</td>
+<td align="right">50.0833</td>
+<td align="right">12.01500</td>
+<td align="left">Hijacked</td>
+<td align="left">SOM</td>
+<td align="right">49.572216</td>
+</tr>
+<tr class="even">
+<td align="left">1995-05-31</td>
+<td align="right">50.0833</td>
+<td align="right">12.01500</td>
+<td align="left">Hijacked</td>
+<td align="left">SOM</td>
+<td align="right">49.572216</td>
+</tr>
+</tbody>
+</table>
+<p>The stand-alone file is a gzip-compressed tab-separated values file
+(<code>.tsv.gz</code>).</p>
 </div>
 <div class="section level3">
 <h3 id="hungerford_shootings">
@@ -3073,6 +3185,28 @@ Police Department districts.</p>
 </tbody>
 </table>
 <p>The stand-alone version of this dataset is a geopackage file.</p>
+</div>
+<div class="section level3">
+<h3 id="gulf_of_aden_boundary">
+<code>gulf_of_aden_boundary</code><a class="anchor" aria-label="anchor" href="#gulf_of_aden_boundary"></a>
+</h3>
+<p>This simple features (SF) object contains the Gulf of Aden polygon
+used to select the reports in <code>gulf_of_aden_piracy</code>. The
+table shows the sea name and its Marine Regions identifier.</p>
+<table class="table">
+<thead><tr class="header">
+<th align="left">name</th>
+<th align="right">mrgid</th>
+</tr></thead>
+<tbody><tr class="odd">
+<td align="left">Gulf of Aden</td>
+<td align="right">4265</td>
+</tr></tbody>
+</table>
+<p>The stand-alone file uses Geography Markup Language
+(<code>.gml</code>). When read with <code><a href="https://r-spatial.github.io/sf/reference/st_read.html" class="external-link">sf::read_sf()</a></code>, its
+polygon column is called <code>geometryProperty</code>. In the packaged
+object, it is called <code>geometry</code>.</p>
 </div>
 <div class="section level3">
 <h3 id="japan_prefectures">

@@ -23,6 +23,7 @@ dataset_coords <- tribble(
   "czechia_collisions"           , "Czechia"                 ,   15.47 ,  49.82 ,
   "downtown_homicides"           , "Atlanta, USA"            ,  -84.39 ,  33.75 ,
   "germany_violence_counts"      , "Germany"                 ,   10.45 ,  51.17 ,
+  "gulf_of_aden_piracy"          , "Gulf of Aden"            ,   48.11 ,  13.03 ,
   "hungerford_shootings"         , "Hungerford, UK"          ,   -1.51 ,  51.42 ,
   "japan_violence_counts"        , "Japan"                   ,  138.25 ,  36.20 ,
   "lancashire_asb"               , "Lancashire, UK"          ,   -2.61 ,  53.88 ,

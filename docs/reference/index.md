@@ -25,6 +25,8 @@ or incident, including information about the crime/incident location.
   : Homicides in downtown Atlanta in 2019
 - [`glenrose_heights_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/glenrose_heights_homicides.md)
   : Homicides in Glenrose Heights in 2019
+- [`gulf_of_aden_piracy`](https://pkgs.lesscrime.info/crimemappingdata/reference/gulf_of_aden_piracy.md)
+  : Reported piracy incidents in the Gulf of Aden
 - [`hungerford_shootings`](https://pkgs.lesscrime.info/crimemappingdata/reference/hungerford_shootings.md)
   : Shootings in the Hungerford Massacre
 - [`lancashire_asb`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_asb.md)
@@ -96,6 +98,8 @@ below.
   : Alcaldías (boroughs) of Mexico City
 - [`chicago_police_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/chicago_police_districts.md)
   : Chicago Police Department Districts
+- [`gulf_of_aden_boundary`](https://pkgs.lesscrime.info/crimemappingdata/reference/gulf_of_aden_boundary.md)
+  : Boundary of the Gulf of Aden
 - [`japan_prefectures`](https://pkgs.lesscrime.info/crimemappingdata/reference/japan_prefectures.md)
   : Japanese prefecture boundaries, 2019
 - [`lancashire_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/lancashire_districts.md)
