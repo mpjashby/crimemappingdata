@@ -9,10 +9,10 @@
 #'   \item{date}{Date of the incident.}
 #'   \item{longitude}{Incident longitude in decimal degrees (WGS 84).}
 #'   \item{latitude}{Incident latitude in decimal degrees (WGS 84).}
-#'   \item{attack_type}{Incident category as recorded in the source.}
-#'   \item{nearest_country}{Three-letter country code for the country
+#'   \item{attackType}{Incident category as recorded in the source.}
+#'   \item{nearestCountry}{Three-letter country code for the country
 #'     nearest the reported position.}
-#'   \item{shore_dist_km}{Distance from the reported position to shore,
+#'   \item{shoreDistKm}{Distance from the reported position to shore,
 #'     in kilometres.}
 #' }
 #'

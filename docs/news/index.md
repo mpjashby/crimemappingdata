@@ -1,5 +1,9 @@
 # Changelog
 
+## crimemappingdata 0.4.5
+
+- Updated column names in `gulf_of_aden_piracy` and `gulf_of_aden_boundary`.
+
 ## crimemappingdata 0.4.4
 
 - Added new `gulf_of_aden_piracy` dataset of pirate attacks in the Gulf

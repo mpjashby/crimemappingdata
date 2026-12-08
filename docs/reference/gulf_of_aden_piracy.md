@@ -27,16 +27,16 @@ A data frame with 388 rows and 6 columns:
 
   Incident latitude in decimal degrees (WGS 84).
 
-- attack_type:
+- attackType:
 
   Incident category as recorded in the source.
 
-- nearest_country:
+- nearestCountry:
 
   Three-letter country code for the country nearest the reported
   position.
 
-- shore_dist_km:
+- shoreDistKm:
 
   Distance from the reported position to shore, in kilometres.
 

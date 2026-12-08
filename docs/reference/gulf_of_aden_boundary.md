@@ -14,15 +14,15 @@ gulf_of_aden_boundary
 
 An sf object with 1 row and 3 columns:
 
-- name:
+- Name:
 
   Name of the sea area.
 
-- mrgid:
+- Mrgid:
 
   Marine Regions geographic identifier.
 
-- geometry:
+- Geometry:
 
   Polygon geometry in WGS 84 (EPSG:4326).
 

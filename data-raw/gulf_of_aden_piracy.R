@@ -7,8 +7,9 @@ pacman::p_load(sf, tidyverse)
 gulf_of_aden_boundary <- mregions2::mrp_get(
   "iho",
   cql_filter = "mrgid = 4265"
-) |> 
-  select(name, mrgid, geometry) |> 
+) |>
+  select(name, mrgid, geometry) |>
+  rename_with(str_to_title) |>
   write_sf(
     here::here("inst/extdata/gulf_of_aden_boundary.gml"),
     dataset_options = "XSISCHEMA=OFF"
@@ -59,6 +60,7 @@ gulf_of_aden_piracy <- read_csv(
   ) |>
   sfhotspot::hotspot_clip(gulf_of_aden_boundary, quiet = TRUE) |>
   st_drop_geometry() |>
+  rename_with(str_to_camel) |>
   write_tsv(here::here("inst/extdata/gulf_of_aden_piracy.tsv.gz"))
 
 # Save the same three datasets as compressed package data objects

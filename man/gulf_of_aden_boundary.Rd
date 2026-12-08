@@ -7,9 +7,9 @@
 \format{
 An sf object with 1 row and 3 columns:
 \describe{
-\item{name}{Name of the sea area.}
-\item{mrgid}{Marine Regions geographic identifier.}
-\item{geometry}{Polygon geometry in WGS 84 (EPSG:4326).}
+\item{Name}{Name of the sea area.}
+\item{Mrgid}{Marine Regions geographic identifier.}
+\item{Geometry}{Polygon geometry in WGS 84 (EPSG:4326).}
 }
 
 The stand-alone file is available in Geography Markup Language (GML)

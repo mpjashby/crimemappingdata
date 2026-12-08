@@ -201,7 +201,7 @@ use the dates and coordinates to compare the density of reported
 incidents across time periods, using `gulf_of_aden_boundary` as the
 study area.
 
-| date       | longitude | latitude | attack_type | nearest_country | shore_dist_km |
+| date       | longitude | latitude | attackType | nearestCountry | shoreDistKm |
 |:-----------|----------:|---------:|:------------|:----------------|--------------:|
 | 1994-02-10 |   43.1667 | 11.66667 | Hijacked    | DJI             |      6.285267 |
 | 1995-02-28 |   43.6167 | 11.58333 | Attempted   | SOM             |     26.346178 |
@@ -763,7 +763,7 @@ This simple features (SF) object contains the Gulf of Aden polygon used
 to select the reports in `gulf_of_aden_piracy`. The table shows the sea
 name and its Marine Regions identifier.
 
-| name         | mrgid |
+| Name         | Mrgid |
 |:-------------|------:|
 | Gulf of Aden |  4265 |
 

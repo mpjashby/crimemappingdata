@@ -27,14 +27,14 @@
       <Width>33</Width>
     </PropertyDefn>
     <PropertyDefn>
-      <Name>name</Name>
-      <ElementPath>name</ElementPath>
+      <Name>Name</Name>
+      <ElementPath>Name</ElementPath>
       <Type>String</Type>
       <Width>12</Width>
     </PropertyDefn>
     <PropertyDefn>
-      <Name>mrgid</Name>
-      <ElementPath>mrgid</ElementPath>
+      <Name>Mrgid</Name>
+      <ElementPath>Mrgid</ElementPath>
       <Type>Integer</Type>
     </PropertyDefn>
   </GMLFeatureClass>
