@@ -1,5 +1,10 @@
 # Changelog
 
+## crimemappingdata 0.4.7
+
+- Replaced the stand-alone Yarra suburb boundaries KML with a FlatGeobuf
+  file so that `sf::read_sf()` preserves `LOC_PID` and `LOC_NAME`.
+
 ## crimemappingdata 0.4.6
 
 - Added `edmonton_fire_inc`, fire-service calls in Edmonton in 2024, and

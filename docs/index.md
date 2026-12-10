@@ -107,7 +107,7 @@ World map showing the locations of the datasets included in the package.
 | [`uttar_pradesh_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_population.html) | Population of districts in Uttar Pradesh | `.csv` |
 | [`vancouver_thefts`](https://pkgs.lesscrime.info/crimemappingdata/reference/vancouver_thefts.html) | Thefts in Vancouver in 2020 | `.csv.gz` |
 | [`yarra_dumping`](https://pkgs.lesscrime.info/crimemappingdata/reference/yarra_dumping.html) | Reported waste dumping in the City of Yarra, Victoria | `.tab.gz` |
-| [`yarra_suburbs`](https://pkgs.lesscrime.info/crimemappingdata/reference/yarra_suburbs.html) | Suburb boundaries for the City of Yarra, Victoria | `.kml` |
+| [`yarra_suburbs`](https://pkgs.lesscrime.info/crimemappingdata/reference/yarra_suburbs.html) | Suburb boundaries for the City of Yarra, Victoria | `.fgb` |
 
 Note that gzipped CSV files (with the file extension `.csv.gz`) can be
 opened using

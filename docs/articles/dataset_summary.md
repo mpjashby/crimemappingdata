@@ -1253,8 +1253,7 @@ of Yarra boundary.
 | loc6de0828869d7 | COLLINGWOOD    | \<SF polygon\> |
 | loc1032c5d1ed5f | FAIRFIELD      | \<SF polygon\> |
 
-The stand-alone version of this dataset is a Keyhole Markup Language
-(KML) file.
+The stand-alone version of this dataset is a FlatGeobuf file.
 
 Students can match `LOC_NAME` to `suburb` in `yarra_dumping` by
 converting the waste dumping suburb names to upper case.

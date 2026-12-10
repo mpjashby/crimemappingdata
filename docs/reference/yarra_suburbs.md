@@ -25,8 +25,8 @@ An sf object with 14 rows and 3 columns:
 
   Suburb boundary in GDA94 (EPSG:4283).
 
-The stand-alone file is a Keyhole Markup Language (KML) file:
-<https://mpjashby.github.io/crimemappingdata/yarra_suburbs.kml>.
+The stand-alone file is a FlatGeobuf file:
+<https://mpjashby.github.io/crimemappingdata/yarra_suburbs.fgb>.
 
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 <https://creativecommons.org/licenses/by/4.0/>.

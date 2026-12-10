@@ -51,7 +51,7 @@ yarra_suburbs <- read_sf(
       )
   ) |>
   select(LOC_PID, LOC_NAME, geometry) |>
-  write_sf(here::here("inst/extdata/yarra_suburbs.kml"))
+  write_sf(here::here("inst/extdata/yarra_suburbs.fgb"))
 
 # Save the same three datasets as compressed package data objects
 usethis::use_data(
