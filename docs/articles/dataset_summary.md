@@ -1,11 +1,11 @@
 # Summary of available datasets
 
-The `crimemappindata` package contains 59 datasets that are designed to
+The `crimemappingdata` package contains 63 datasets that are designed to
 be used in teaching crime mapping and crime analysis more generally.
 There are several different types of data available:
 
 - Point-level crime data.
-- Area-level crime counts.
+- Area-level crime and incident data.
 - Supporting data, such as population data and spatial boundaries.
 
 The `crimemappingdata` package is licensed under the MIT Licence, but
@@ -193,6 +193,30 @@ using in plotting the points on a map.
 The stand-alone versions of these datasets are available as both CSV and
 geopackage files.
 
+### `edmonton_fire_inc`
+
+Dataset of 33,070 fire-service calls in Edmonton, Alberta, in 2024. The
+data include fires, alarms, rescues, hazardous materials and motor
+vehicle incidents.
+
+| EVENT_NUMBER | DISPATCH_YEAR | DISPATCH_MONTH | DISPATCH_DAY | DISPATCH_DATE | DISPATCH_TIME | EVENT_DURATION_MINS | EVENT_DESCRIPTION | LONGITUDE | LATITUDE |
+|:---|---:|---:|---:|:---|:---|---:|:---|---:|---:|
+| E24008922 | 2024 | 1 | 20 | 2024-01-20 | 85990 secs | 56 | alarms | -113.4466 | 53.64194 |
+| E24027833 | 2024 | 3 | 17 | 2024-03-17 | 78486 secs | 41 | indoor fire | -113.4455 | 53.61016 |
+| E24005030 | 2024 | 1 | 10 | 2024-01-10 | 78160 secs | 7 | indoor fire | -113.5440 | 53.56110 |
+| E24016368 | 2024 | 2 | 12 | 2024-02-12 | 75759 secs | 15 | motor vehicle incident | -113.6124 | 53.43668 |
+| E24042592 | 2024 | 5 | 4 | 2024-05-04 | 1211 secs | 9 | outside fire | -113.4957 | 53.53889 |
+| E24003992 | 2024 | 1 | 7 | 2024-01-07 | 65962 secs | 11 | alarms | -113.4521 | 53.58501 |
+| E24009297 | 2024 | 1 | 22 | 2024-01-22 | 30772 secs | 21 | alarms | -113.4960 | 53.42355 |
+| E24003456 | 2024 | 1 | 5 | 2024-01-05 | 61939 secs | 7 | outside fire | -113.5121 | 53.55141 |
+| E24023938 | 2024 | 3 | 6 | 2024-03-06 | 19894 secs | 3 | rescue | -113.4861 | 53.52000 |
+| E24014229 | 2024 | 2 | 6 | 2024-02-06 | 27483 secs | 8 | motor vehicle incident | -113.4673 | 53.39585 |
+
+The stand-alone version of this dataset is an Excel (`.xlsx`) file.
+
+Students can use the incident co-ordinates and `edmonton_nbhds` to count
+calls by neighbourhood.
+
 ### `gulf_of_aden_piracy`
 
 The dataset contains 388 reported piracy incidents in the Gulf of Aden,
@@ -202,17 +226,17 @@ incidents across time periods, using `gulf_of_aden_boundary` as the
 study area.
 
 | date       | longitude | latitude | attackType | nearestCountry | shoreDistKm |
-|:-----------|----------:|---------:|:------------|:----------------|--------------:|
-| 1994-02-10 |   43.1667 | 11.66667 | Hijacked    | DJI             |      6.285267 |
-| 1995-02-28 |   43.6167 | 11.58333 | Attempted   | SOM             |     26.346178 |
-| 1995-04-03 |   50.8100 | 12.14500 | Boarding    | SOM             |     17.294587 |
-| 1995-04-22 |   50.8000 | 12.15000 | Hijacked    | SOM             |     17.798672 |
-| 1995-04-28 |   50.7167 | 12.13333 | Attempted   | SOM             |     17.396661 |
-| 1995-05-03 |   51.0333 | 12.20000 | Attempted   | SOM             |     30.400643 |
-| 1995-05-03 |   50.8500 | 12.10000 | Attempted   | SOM             |     13.515961 |
-| 1995-05-12 |   43.4350 | 12.00720 | Hijacked    | DJI             |      4.654285 |
-| 1995-05-31 |   50.0833 | 12.01500 | Hijacked    | SOM             |     49.572216 |
-| 1995-05-31 |   50.0833 | 12.01500 | Hijacked    | SOM             |     49.572216 |
+|:-----------|----------:|---------:|:-----------|:---------------|------------:|
+| 1994-02-10 |   43.1667 | 11.66667 | Hijacked   | DJI            |    6.285267 |
+| 1995-02-28 |   43.6167 | 11.58333 | Attempted  | SOM            |   26.346178 |
+| 1995-04-03 |   50.8100 | 12.14500 | Boarding   | SOM            |   17.294587 |
+| 1995-04-22 |   50.8000 | 12.15000 | Hijacked   | SOM            |   17.798672 |
+| 1995-04-28 |   50.7167 | 12.13333 | Attempted  | SOM            |   17.396661 |
+| 1995-05-03 |   51.0333 | 12.20000 | Attempted  | SOM            |   30.400643 |
+| 1995-05-03 |   50.8500 | 12.10000 | Attempted  | SOM            |   13.515961 |
+| 1995-05-12 |   43.4350 | 12.00720 | Hijacked   | DJI            |    4.654285 |
+| 1995-05-31 |   50.0833 | 12.01500 | Hijacked   | SOM            |   49.572216 |
+| 1995-05-31 |   50.0833 | 12.01500 | Hijacked   | SOM            |   49.572216 |
 
 The stand-alone file is a gzip-compressed tab-separated values file
 (`.tsv.gz`).
@@ -673,6 +697,31 @@ districts of the state of Uttar Pradesh, India, in 2014.
 
 The stand-alone version of this dataset is a CSV file.
 
+### `yarra_dumping`
+
+Dataset of 10,357 waste dumping reports in the City of Yarra, Australia,
+in 2018. Each row represents one report and records the suburb, type of
+waste and volume in cubic metres.
+
+|     date | time       | suburb        | waste_type           | volume_m3 |
+|---------:|:-----------|:--------------|:---------------------|----------:|
+| 20181231 | 54300 secs | Fitzroy North | Multiple waste types |       1.0 |
+| 20181231 | 52860 secs | Alphington    | General waste        |       1.0 |
+| 20181231 | 52620 secs | Abbotsford    | General waste        |       1.0 |
+| 20181231 | 52140 secs | Carlton North | General waste        |       2.5 |
+| 20181231 | 50880 secs | Clifton Hill  | Multiple waste types |       1.0 |
+| 20181231 | 50700 secs | Collingwood   | General waste        |       1.0 |
+| 20181231 | 49680 secs | Collingwood   | General waste        |       1.5 |
+| 20181231 | 49380 secs | Clifton Hill  | Multiple waste types |       1.5 |
+| 20181231 | 48840 secs | Fitzroy       | General waste        |       0.5 |
+| 20181231 | 48720 secs | Collingwood   | General waste        |       1.0 |
+
+The stand-alone version of this dataset is a gzipped tab-separated
+values (`.tab.gz`) file.
+
+Students can count reports by suburb and join the counts to
+`yarra_suburbs` to map dumping across the city.
+
 ## Supporting data
 
 ### `buenos_aires_subte_lines` and `buenos_aires_subte_stations`
@@ -756,6 +805,30 @@ Department districts.
 | 5    | District 5  | \<SF polygon\> |
 
 The stand-alone version of this dataset is a geopackage file.
+
+### `edmonton_nbhds`
+
+Simple features (SF) object containing the boundaries of 407
+neighbourhoods in Edmonton, Alberta. Each neighbourhood has a name and a
+planning district.
+
+| name                    | district      | geometry       |
+|:------------------------|:--------------|:---------------|
+| ABBOTTSFIELD            | North Central | \<SF polygon\> |
+| ALBANY                  | Northwest     | \<SF polygon\> |
+| ALBERTA AVENUE          | North Central | \<SF polygon\> |
+| ALBERTA PARK INDUSTRIAL | Jasper Place  | \<SF polygon\> |
+| ALCES                   | Ellerslie     | \<SF polygon\> |
+| ALDERGROVE              | West Edmonton | \<SF polygon\> |
+| ALLARD                  | Southwest     | \<SF polygon\> |
+| ALLENDALE               | Scona         | \<SF polygon\> |
+| AMBLESIDE               | Southwest     | \<SF polygon\> |
+| ANTHONY HENDAY          | West Henday   | \<SF polygon\> |
+
+The stand-alone version of this dataset is a zipped shapefile.
+
+This dataset can be used together with `edmonton_fire_inc` to teach
+spatial joins.
 
 ### `gulf_of_aden_boundary`
 
@@ -1160,3 +1233,28 @@ crime rates.
 | BG   | Baghpat        | Baghpat      | Meerut    |    1303048 | 5237 |         249 |
 
 The stand-alone version of this dataset is a CSV file.
+
+### `yarra_suburbs`
+
+Simple features (SF) object containing the full boundaries of the 14
+suburbs recorded in `yarra_dumping`. Some suburbs extend beyond the City
+of Yarra boundary.
+
+| LOC_PID         | LOC_NAME       | geometry       |
+|:----------------|:---------------|:---------------|
+| locb9872f35df41 | ABBOTSFORD     | \<SF polygon\> |
+| loc61df9930af3b | ALPHINGTON     | \<SF polygon\> |
+| loc87f2ad0c0fd7 | CREMORNE       | \<SF polygon\> |
+| loc79e45c9fa669 | BRUNSWICK EAST | \<SF polygon\> |
+| loc7c0af2fd89ec | BURNLEY        | \<SF polygon\> |
+| loca0398a35cf5e | CARLTON        | \<SF polygon\> |
+| loc533a569e6f80 | CARLTON NORTH  | \<SF polygon\> |
+| locb20cdea6f682 | CLIFTON HILL   | \<SF polygon\> |
+| loc6de0828869d7 | COLLINGWOOD    | \<SF polygon\> |
+| loc1032c5d1ed5f | FAIRFIELD      | \<SF polygon\> |
+
+The stand-alone version of this dataset is a Keyhole Markup Language
+(KML) file.
+
+Students can match `LOC_NAME` to `suburb` in `yarra_dumping` by
+converting the waste dumping suburb names to upper case.

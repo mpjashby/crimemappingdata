@@ -1,8 +1,17 @@
 # Changelog
 
+## crimemappingdata 0.4.6
+
+- Added `edmonton_fire_inc`, fire-service calls in Edmonton in 2024, and
+  `edmonton_nbhds`, the city’s neighbourhood boundaries.
+- Added `yarra_dumping`, waste dumping reports in the City of Yarra in
+  2018, and `yarra_suburbs`, boundaries of the suburbs recorded in those
+  reports.
+
 ## crimemappingdata 0.4.5
 
-- Updated column names in `gulf_of_aden_piracy` and `gulf_of_aden_boundary`.
+- Updated column names in `gulf_of_aden_piracy` and
+  `gulf_of_aden_boundary`.
 
 ## crimemappingdata 0.4.4
 

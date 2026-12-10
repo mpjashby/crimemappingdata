@@ -65,9 +65,4 @@ if (interactive() || identical(Sys.getenv("IN_PKGDOWN"), "true")) {
     size = 0.6
   )
 }
-#> 1 could not be loaded for type cartolight
-#> Error in (function (type = "osm", zoom = NULL, zoomin = -2, forcedownload = FALSE,     cachedir = NULL, progress = c("text", "none"), quiet = TRUE,     interpolate = TRUE, data = NULL, mapping = NULL, alpha = 1,     api_key = NULL) {    progress <- match.arg(progress)    if (!is.null(zoom)) {        zoomin <- 0    }    if (is.null(data)) {        if (is.null(zoom)) {            data <- data.frame(type = type, zoomin = zoomin,                 stringsAsFactors = FALSE)            mapping <- ggplot2::aes(type = type, zoomin = zoomin)        }        else {            data <- data.frame(type = type, zoom = zoom, zoomin = zoomin,                 stringsAsFactors = FALSE)            mapping <- ggplot2::aes(type = type, zoom = zoom,                 zoomin = zoomin)        }    }    c(ggplot2::layer(data = data, mapping = mapping, geom = GeomMapTile,         stat = "identity", position = "identity", params = list(forcedownload = forcedownload,             cachedir = cachedir, progress = progress, quiet = quiet,             interpolate = interpolate, alpha = alpha, api_key = api_key),         inherit.aes = FALSE, show.legend = FALSE), ggplot2::geom_sf(data = sf::st_sfc(sf::st_point(),         crs = sf::st_crs(3857)), inherit.aes = FALSE, show.legend = FALSE))})(type = "cartolight", zoom = NULL, zoomin = 0, progress = "none"): Problem while converting geom to grob.
-#> ℹ Error occurred in the 1st layer.
-#> Caused by error in `seq_len()`:
-#> ! argument must be coercible to non-negative integer
 ```

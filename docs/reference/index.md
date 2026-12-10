@@ -23,6 +23,8 @@ or incident, including information about the crime/incident location.
   : Motorcycle thefts in Czechia
 - [`downtown_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/downtown_homicides.md)
   : Homicides in downtown Atlanta in 2019
+- [`edmonton_fire_inc`](https://pkgs.lesscrime.info/crimemappingdata/reference/edmonton_fire_inc.md)
+  : Fire-service calls in Edmonton, Alberta
 - [`glenrose_heights_homicides`](https://pkgs.lesscrime.info/crimemappingdata/reference/glenrose_heights_homicides.md)
   : Homicides in Glenrose Heights in 2019
 - [`gulf_of_aden_piracy`](https://pkgs.lesscrime.info/crimemappingdata/reference/gulf_of_aden_piracy.md)
@@ -62,9 +64,8 @@ or incident, including information about the crime/incident location.
 
 ## Area-level crime data
 
-Datasets in which each row represents the count of crimes or incidents
-in an area, often for use together with a supporting dataset of area
-boundaries.
+Datasets recording crimes or incidents by area, often for use together
+with a supporting dataset of area boundaries.
 
 - [`germany_violence_counts`](https://pkgs.lesscrime.info/crimemappingdata/reference/germany_violence_counts.md)
   : Count of violence in German states
@@ -80,6 +81,8 @@ boundaries.
   : Stalking in Queensland from 2001 to 2022
 - [`uttar_pradesh_murders`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_murders.md)
   : Murders in Uttar Pradesh
+- [`yarra_dumping`](https://pkgs.lesscrime.info/crimemappingdata/reference/yarra_dumping.md)
+  : Reported waste dumping in the City of Yarra, Victoria
 
 ## Supporting data
 
@@ -98,6 +101,8 @@ below.
   : Alcaldías (boroughs) of Mexico City
 - [`chicago_police_districts`](https://pkgs.lesscrime.info/crimemappingdata/reference/chicago_police_districts.md)
   : Chicago Police Department Districts
+- [`edmonton_nbhds`](https://pkgs.lesscrime.info/crimemappingdata/reference/edmonton_nbhds.md)
+  : Neighbourhood boundaries in Edmonton, Alberta
 - [`gulf_of_aden_boundary`](https://pkgs.lesscrime.info/crimemappingdata/reference/gulf_of_aden_boundary.md)
   : Boundary of the Gulf of Aden
 - [`japan_prefectures`](https://pkgs.lesscrime.info/crimemappingdata/reference/japan_prefectures.md)
@@ -138,3 +143,5 @@ below.
   : Districts of Uttar Pradesh
 - [`uttar_pradesh_population`](https://pkgs.lesscrime.info/crimemappingdata/reference/uttar_pradesh_population.md)
   : Population of districts in Uttar Pradesh
+- [`yarra_suburbs`](https://pkgs.lesscrime.info/crimemappingdata/reference/yarra_suburbs.md)
+  : Suburb boundaries for the City of Yarra, Victoria

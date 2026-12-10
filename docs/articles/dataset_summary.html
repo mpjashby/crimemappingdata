@@ -20,7 +20,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">crimemappingdata</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.4.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.4.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -65,12 +65,12 @@
 
     
     
-<p>The <code>crimemappindata</code> package contains 59 datasets that
+<p>The <code>crimemappingdata</code> package contains 63 datasets that
 are designed to be used in teaching crime mapping and crime analysis
 more generally. There are several different types of data available:</p>
 <ul>
 <li>Point-level crime data.</li>
-<li>Area-level crime counts.</li>
+<li>Area-level crime and incident data.</li>
 <li>Supporting data, such as population data and spatial
 boundaries.</li>
 </ul>
@@ -871,6 +871,166 @@ WALK APARTMENTS<br>26 February @ 02:00</td>
 and geopackage files.</p>
 </div>
 <div class="section level3">
+<h3 id="edmonton_fire_inc">
+<code>edmonton_fire_inc</code><a class="anchor" aria-label="anchor" href="#edmonton_fire_inc"></a>
+</h3>
+<p>Dataset of 33,070 fire-service calls in Edmonton, Alberta, in 2024.
+The data include fires, alarms, rescues, hazardous materials and motor
+vehicle incidents.</p>
+<table style="width:100%;" class="table">
+<colgroup>
+<col width="8%">
+<col width="9%">
+<col width="10%">
+<col width="8%">
+<col width="9%">
+<col width="9%">
+<col width="13%">
+<col width="15%">
+<col width="6%">
+<col width="6%">
+</colgroup>
+<thead><tr class="header">
+<th align="left">EVENT_NUMBER</th>
+<th align="right">DISPATCH_YEAR</th>
+<th align="right">DISPATCH_MONTH</th>
+<th align="right">DISPATCH_DAY</th>
+<th align="left">DISPATCH_DATE</th>
+<th align="left">DISPATCH_TIME</th>
+<th align="right">EVENT_DURATION_MINS</th>
+<th align="left">EVENT_DESCRIPTION</th>
+<th align="right">LONGITUDE</th>
+<th align="right">LATITUDE</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td align="left">E24008922</td>
+<td align="right">2024</td>
+<td align="right">1</td>
+<td align="right">20</td>
+<td align="left">2024-01-20</td>
+<td align="left">85990 secs</td>
+<td align="right">56</td>
+<td align="left">alarms</td>
+<td align="right">-113.4466</td>
+<td align="right">53.64194</td>
+</tr>
+<tr class="even">
+<td align="left">E24027833</td>
+<td align="right">2024</td>
+<td align="right">3</td>
+<td align="right">17</td>
+<td align="left">2024-03-17</td>
+<td align="left">78486 secs</td>
+<td align="right">41</td>
+<td align="left">indoor fire</td>
+<td align="right">-113.4455</td>
+<td align="right">53.61016</td>
+</tr>
+<tr class="odd">
+<td align="left">E24005030</td>
+<td align="right">2024</td>
+<td align="right">1</td>
+<td align="right">10</td>
+<td align="left">2024-01-10</td>
+<td align="left">78160 secs</td>
+<td align="right">7</td>
+<td align="left">indoor fire</td>
+<td align="right">-113.5440</td>
+<td align="right">53.56110</td>
+</tr>
+<tr class="even">
+<td align="left">E24016368</td>
+<td align="right">2024</td>
+<td align="right">2</td>
+<td align="right">12</td>
+<td align="left">2024-02-12</td>
+<td align="left">75759 secs</td>
+<td align="right">15</td>
+<td align="left">motor vehicle incident</td>
+<td align="right">-113.6124</td>
+<td align="right">53.43668</td>
+</tr>
+<tr class="odd">
+<td align="left">E24042592</td>
+<td align="right">2024</td>
+<td align="right">5</td>
+<td align="right">4</td>
+<td align="left">2024-05-04</td>
+<td align="left">1211 secs</td>
+<td align="right">9</td>
+<td align="left">outside fire</td>
+<td align="right">-113.4957</td>
+<td align="right">53.53889</td>
+</tr>
+<tr class="even">
+<td align="left">E24003992</td>
+<td align="right">2024</td>
+<td align="right">1</td>
+<td align="right">7</td>
+<td align="left">2024-01-07</td>
+<td align="left">65962 secs</td>
+<td align="right">11</td>
+<td align="left">alarms</td>
+<td align="right">-113.4521</td>
+<td align="right">53.58501</td>
+</tr>
+<tr class="odd">
+<td align="left">E24009297</td>
+<td align="right">2024</td>
+<td align="right">1</td>
+<td align="right">22</td>
+<td align="left">2024-01-22</td>
+<td align="left">30772 secs</td>
+<td align="right">21</td>
+<td align="left">alarms</td>
+<td align="right">-113.4960</td>
+<td align="right">53.42355</td>
+</tr>
+<tr class="even">
+<td align="left">E24003456</td>
+<td align="right">2024</td>
+<td align="right">1</td>
+<td align="right">5</td>
+<td align="left">2024-01-05</td>
+<td align="left">61939 secs</td>
+<td align="right">7</td>
+<td align="left">outside fire</td>
+<td align="right">-113.5121</td>
+<td align="right">53.55141</td>
+</tr>
+<tr class="odd">
+<td align="left">E24023938</td>
+<td align="right">2024</td>
+<td align="right">3</td>
+<td align="right">6</td>
+<td align="left">2024-03-06</td>
+<td align="left">19894 secs</td>
+<td align="right">3</td>
+<td align="left">rescue</td>
+<td align="right">-113.4861</td>
+<td align="right">53.52000</td>
+</tr>
+<tr class="even">
+<td align="left">E24014229</td>
+<td align="right">2024</td>
+<td align="right">2</td>
+<td align="right">6</td>
+<td align="left">2024-02-06</td>
+<td align="left">27483 secs</td>
+<td align="right">8</td>
+<td align="left">motor vehicle incident</td>
+<td align="right">-113.4673</td>
+<td align="right">53.39585</td>
+</tr>
+</tbody>
+</table>
+<p>The stand-alone version of this dataset is an Excel
+(<code>.xlsx</code>) file.</p>
+<p>Students can use the incident co-ordinates and
+<code>edmonton_nbhds</code> to count calls by neighbourhood.</p>
+</div>
+<div class="section level3">
 <h3 id="gulf_of_aden_piracy">
 <code>gulf_of_aden_piracy</code><a class="anchor" aria-label="anchor" href="#gulf_of_aden_piracy"></a>
 </h3>
@@ -881,12 +1041,12 @@ reported incidents across time periods, using
 <code>gulf_of_aden_boundary</code> as the study area.</p>
 <table class="table">
 <colgroup>
-<col width="15%">
+<col width="16%">
+<col width="14%">
 <col width="13%">
-<col width="12%">
 <col width="16%">
 <col width="22%">
-<col width="19%">
+<col width="17%">
 </colgroup>
 <thead><tr class="header">
 <th align="left">date</th>
@@ -2896,6 +3056,99 @@ administrative districts of the state of Uttar Pradesh, India, in
 </table>
 <p>The stand-alone version of this dataset is a CSV file.</p>
 </div>
+<div class="section level3">
+<h3 id="yarra_dumping">
+<code>yarra_dumping</code><a class="anchor" aria-label="anchor" href="#yarra_dumping"></a>
+</h3>
+<p>Dataset of 10,357 waste dumping reports in the City of Yarra,
+Australia, in 2018. Each row represents one report and records the
+suburb, type of waste and volume in cubic metres.</p>
+<table class="table">
+<thead><tr class="header">
+<th align="right">date</th>
+<th align="left">time</th>
+<th align="left">suburb</th>
+<th align="left">waste_type</th>
+<th align="right">volume_m3</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td align="right">20181231</td>
+<td align="left">54300 secs</td>
+<td align="left">Fitzroy North</td>
+<td align="left">Multiple waste types</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="even">
+<td align="right">20181231</td>
+<td align="left">52860 secs</td>
+<td align="left">Alphington</td>
+<td align="left">General waste</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="odd">
+<td align="right">20181231</td>
+<td align="left">52620 secs</td>
+<td align="left">Abbotsford</td>
+<td align="left">General waste</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="even">
+<td align="right">20181231</td>
+<td align="left">52140 secs</td>
+<td align="left">Carlton North</td>
+<td align="left">General waste</td>
+<td align="right">2.5</td>
+</tr>
+<tr class="odd">
+<td align="right">20181231</td>
+<td align="left">50880 secs</td>
+<td align="left">Clifton Hill</td>
+<td align="left">Multiple waste types</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="even">
+<td align="right">20181231</td>
+<td align="left">50700 secs</td>
+<td align="left">Collingwood</td>
+<td align="left">General waste</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="odd">
+<td align="right">20181231</td>
+<td align="left">49680 secs</td>
+<td align="left">Collingwood</td>
+<td align="left">General waste</td>
+<td align="right">1.5</td>
+</tr>
+<tr class="even">
+<td align="right">20181231</td>
+<td align="left">49380 secs</td>
+<td align="left">Clifton Hill</td>
+<td align="left">Multiple waste types</td>
+<td align="right">1.5</td>
+</tr>
+<tr class="odd">
+<td align="right">20181231</td>
+<td align="left">48840 secs</td>
+<td align="left">Fitzroy</td>
+<td align="left">General waste</td>
+<td align="right">0.5</td>
+</tr>
+<tr class="even">
+<td align="right">20181231</td>
+<td align="left">48720 secs</td>
+<td align="left">Collingwood</td>
+<td align="left">General waste</td>
+<td align="right">1.0</td>
+</tr>
+</tbody>
+</table>
+<p>The stand-alone version of this dataset is a gzipped tab-separated
+values (<code>.tab.gz</code>) file.</p>
+<p>Students can count reports by suburb and join the counts to
+<code>yarra_suburbs</code> to map dumping across the city.</p>
+</div>
 </div>
 <div class="section level2">
 <h2 id="supporting-data">Supporting data<a class="anchor" aria-label="anchor" href="#supporting-data"></a>
@@ -3185,6 +3438,76 @@ Police Department districts.</p>
 </tbody>
 </table>
 <p>The stand-alone version of this dataset is a geopackage file.</p>
+</div>
+<div class="section level3">
+<h3 id="edmonton_nbhds">
+<code>edmonton_nbhds</code><a class="anchor" aria-label="anchor" href="#edmonton_nbhds"></a>
+</h3>
+<p>Simple features (SF) object containing the boundaries of 407
+neighbourhoods in Edmonton, Alberta. Each neighbourhood has a name and a
+planning district.</p>
+<table class="table">
+<thead><tr class="header">
+<th align="left">name</th>
+<th align="left">district</th>
+<th align="left">geometry</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td align="left">ABBOTTSFIELD</td>
+<td align="left">North Central</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">ALBANY</td>
+<td align="left">Northwest</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">ALBERTA AVENUE</td>
+<td align="left">North Central</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">ALBERTA PARK INDUSTRIAL</td>
+<td align="left">Jasper Place</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">ALCES</td>
+<td align="left">Ellerslie</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">ALDERGROVE</td>
+<td align="left">West Edmonton</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">ALLARD</td>
+<td align="left">Southwest</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">ALLENDALE</td>
+<td align="left">Scona</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">AMBLESIDE</td>
+<td align="left">Southwest</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">ANTHONY HENDAY</td>
+<td align="left">West Henday</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+</tbody>
+</table>
+<p>The stand-alone version of this dataset is a zipped shapefile.</p>
+<p>This dataset can be used together with <code>edmonton_fire_inc</code>
+to teach spatial joins.</p>
 </div>
 <div class="section level3">
 <h3 id="gulf_of_aden_boundary">
@@ -4648,6 +4971,78 @@ non-spatial joining and calculation of area crime rates.</p>
 </tbody>
 </table>
 <p>The stand-alone version of this dataset is a CSV file.</p>
+</div>
+<div class="section level3">
+<h3 id="yarra_suburbs">
+<code>yarra_suburbs</code><a class="anchor" aria-label="anchor" href="#yarra_suburbs"></a>
+</h3>
+<p>Simple features (SF) object containing the full boundaries of the 14
+suburbs recorded in <code>yarra_dumping</code>. Some suburbs extend
+beyond the City of Yarra boundary.</p>
+<table class="table">
+<thead><tr class="header">
+<th align="left">LOC_PID</th>
+<th align="left">LOC_NAME</th>
+<th align="left">geometry</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td align="left">locb9872f35df41</td>
+<td align="left">ABBOTSFORD</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">loc61df9930af3b</td>
+<td align="left">ALPHINGTON</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">loc87f2ad0c0fd7</td>
+<td align="left">CREMORNE</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">loc79e45c9fa669</td>
+<td align="left">BRUNSWICK EAST</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">loc7c0af2fd89ec</td>
+<td align="left">BURNLEY</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">loca0398a35cf5e</td>
+<td align="left">CARLTON</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">loc533a569e6f80</td>
+<td align="left">CARLTON NORTH</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">locb20cdea6f682</td>
+<td align="left">CLIFTON HILL</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="odd">
+<td align="left">loc6de0828869d7</td>
+<td align="left">COLLINGWOOD</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+<tr class="even">
+<td align="left">loc1032c5d1ed5f</td>
+<td align="left">FAIRFIELD</td>
+<td align="left">&lt;SF polygon&gt;</td>
+</tr>
+</tbody>
+</table>
+<p>The stand-alone version of this dataset is a Keyhole Markup Language
+(KML) file.</p>
+<p>Students can match <code>LOC_NAME</code> to <code>suburb</code> in
+<code>yarra_dumping</code> by converting the waste dumping suburb names
+to upper case.</p>
 </div>
 </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>

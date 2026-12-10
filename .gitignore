@@ -3,7 +3,7 @@ inst/doc
 /doc/
 /Meta/
 rosm.cache/
-/data-raw/raw/new_sources/
+/data-raw/raw/
 
 # Temporarily exclude the unfinished Latvia violence dataset.
 /data-raw/latvia_violence.R

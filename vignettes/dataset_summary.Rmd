@@ -13,10 +13,10 @@ knitr::opts_chunk$set(collapse = TRUE, echo = FALSE, comment = "#>")
 
 
 
-The `crimemappindata` package contains `r nrow(datasets.load::datasets(package = "crimemappingdata"))` datasets that are designed to be used in teaching crime mapping and crime analysis more generally. There are several different types of data available:
+The `crimemappingdata` package contains `r nrow(datasets.load::datasets(package = "crimemappingdata"))` datasets that are designed to be used in teaching crime mapping and crime analysis more generally. There are several different types of data available:
 
   * Point-level crime data.
-  * Area-level crime counts.
+  * Area-level crime and incident data.
   * Supporting data, such as population data and spatial boundaries.
 
 The `crimemappingdata` package is licensed under the MIT Licence, but the individual datasets have been licensed by the data provider using a variety of different open-data licences. Check the manual page for each dataset for details of the relevant licence. Users are responsible for using the data in accordance with the applicable licence for a dataset.
@@ -190,6 +190,25 @@ glenrose_heights_homicides_table |>
 ```
 
 The stand-alone versions of these datasets are available as both CSV and geopackage files.
+
+
+### `edmonton_fire_inc`
+
+```{r}
+data(edmonton_fire_inc, package = "crimemappingdata")
+```
+
+Dataset of `r format(nrow(edmonton_fire_inc), big.mark = ",")` fire-service calls in Edmonton, Alberta, in 2024. The data include fires, alarms, rescues, hazardous materials and motor vehicle incidents.
+
+```{r}
+edmonton_fire_inc |>
+  head(10) |>
+  knitr::kable()
+```
+
+The stand-alone version of this dataset is an Excel (`.xlsx`) file.
+
+Students can use the incident co-ordinates and `edmonton_nbhds` to count calls by neighbourhood.
 
 
 ### `gulf_of_aden_piracy`
@@ -567,6 +586,25 @@ The stand-alone version of this dataset is a CSV file.
 
 
 
+### `yarra_dumping`
+
+```{r}
+data(yarra_dumping, package = "crimemappingdata")
+```
+
+Dataset of `r format(nrow(yarra_dumping), big.mark = ",")` waste dumping reports in the City of Yarra, Australia, in 2018. Each row represents one report and records the suburb, type of waste and volume in cubic metres.
+
+```{r}
+yarra_dumping |>
+  head(10) |>
+  knitr::kable()
+```
+
+The stand-alone version of this dataset is a gzipped tab-separated values (`.tab.gz`) file.
+
+Students can count reports by suburb and join the counts to `yarra_suburbs` to map dumping across the city.
+
+
 ## Supporting data
 
 
@@ -637,6 +675,28 @@ chicago_police_districts_head |>
 ```
 
 The stand-alone version of this dataset is a geopackage file.
+
+
+### `edmonton_nbhds`
+
+```{r}
+data(edmonton_nbhds, package = "crimemappingdata")
+```
+
+Simple features (SF) object containing the boundaries of `r format(nrow(edmonton_nbhds), big.mark = ",")` neighbourhoods in Edmonton, Alberta. Each neighbourhood has a name and a planning district.
+
+```{r}
+edmonton_nbhds_head <- sf::st_drop_geometry(edmonton_nbhds)
+edmonton_nbhds_head$geometry <- "&lt;SF polygon&gt;"
+
+edmonton_nbhds_head |>
+  head(10) |>
+  knitr::kable()
+```
+
+The stand-alone version of this dataset is a zipped shapefile.
+
+This dataset can be used together with `edmonton_fire_inc` to teach spatial joins.
 
 
 ### `gulf_of_aden_boundary`
@@ -974,3 +1034,23 @@ uttar_pradesh_population |>
 The stand-alone version of this dataset is a CSV file.
 
 
+### `yarra_suburbs`
+
+```{r}
+data(yarra_suburbs, package = "crimemappingdata")
+```
+
+Simple features (SF) object containing the full boundaries of the `r format(nrow(yarra_suburbs), big.mark = ",")` suburbs recorded in `yarra_dumping`. Some suburbs extend beyond the City of Yarra boundary.
+
+```{r}
+yarra_suburbs_head <- sf::st_drop_geometry(yarra_suburbs)
+yarra_suburbs_head$geometry <- "&lt;SF polygon&gt;"
+
+yarra_suburbs_head |>
+  head(10) |>
+  knitr::kable()
+```
+
+The stand-alone version of this dataset is a Keyhole Markup Language (KML) file.
+
+Students can match `LOC_NAME` to `suburb` in `yarra_dumping` by converting the waste dumping suburb names to upper case.

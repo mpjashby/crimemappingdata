@@ -1,3 +1,11 @@
+# crimemappingdata 0.4.6
+
+* Added `edmonton_fire_inc`, fire-service calls in Edmonton in 2024, and
+  `edmonton_nbhds`, the city's neighbourhood boundaries.
+* Added `yarra_dumping`, waste dumping reports in the City of Yarra in 2018,
+  and `yarra_suburbs`, boundaries of the suburbs recorded in those reports.
+
+
 # crimemappingdata 0.4.5
 
 * Updated column names in `gulf_of_aden_piracy` and `gulf_of_aden_boundary`.
@@ -15,7 +23,7 @@
   `tempe_opioid_calls`.
 * Improved consistency of cross-referencing between datasets in documentation.
 * Added runable examples for mapping each dataset.
-* Reduced package download size be excluding unnecessary objects.
+* Reduced package download size by excluding unnecessary objects.
 
 
 # crimemappingdata 0.4.2

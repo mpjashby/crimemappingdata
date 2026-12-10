@@ -16,6 +16,7 @@ reference:
   - czechia_collisions
   - czechia_mcycle_thefts
   - downtown_homicides
+  - edmonton_fire_inc
   - glenrose_heights_homicides
   - gulf_of_aden_piracy
   - hungerford_shootings
@@ -36,8 +37,7 @@ reference:
   - vancouver_thefts
 - title: "Area-level crime data"
   desc: >
-    Datasets in which each row represents the count of crimes or incidents in an
-    area, often for use together with a supporting dataset of area boundaries.
+    Datasets recording crimes or incidents by area, often for use together with a supporting dataset of area boundaries.
   contents:
   - germany_violence_counts
   - japan_violence_counts
@@ -46,6 +46,7 @@ reference:
   - poland_property_crime_counts
   - qld_stalking
   - uttar_pradesh_murders
+  - yarra_dumping
 - title: "Supporting data"
   desc: >
     Datasets to support the use of one or more of the crime datasets, often to
@@ -57,6 +58,7 @@ reference:
   - buenos_aires_subte_stations
   - cdmx_alcaldias
   - chicago_police_districts
+  - edmonton_nbhds
   - gulf_of_aden_boundary
   - japan_prefectures
   - lancashire_districts
@@ -77,3 +79,4 @@ reference:
   - tempe_character_areas
   - uttar_pradesh_districts
   - uttar_pradesh_population
+  - yarra_suburbs

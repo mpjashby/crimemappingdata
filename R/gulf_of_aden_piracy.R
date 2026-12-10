@@ -40,7 +40,6 @@
 #'     basemap_type = "cartolight",
 #'     colour = "red2",
 #'     size = 0.6
-#'   ) +
-#'     ggplot2::geom_sf(data = gulf_of_aden_boundary, fill = NA, colour = "grey50")
+#'   )
 #' }
 "gulf_of_aden_piracy"

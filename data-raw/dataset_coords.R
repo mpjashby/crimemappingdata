@@ -22,6 +22,7 @@ dataset_coords <- tribble(
   "cincinnati_burglary"          , "Cincinnati, USA"         ,  -84.51 ,  39.10 ,
   "czechia_collisions"           , "Czechia"                 ,   15.47 ,  49.82 ,
   "downtown_homicides"           , "Atlanta, USA"            ,  -84.39 ,  33.75 ,
+  "edmonton_fire_inc"             , "Edmonton, Canada"        , -113.49 ,  53.54 ,
   "germany_violence_counts"      , "Germany"                 ,   10.45 ,  51.17 ,
   "gulf_of_aden_piracy"          , "Gulf of Aden"            ,   48.11 ,  13.03 ,
   "hungerford_shootings"         , "Hungerford, UK"          ,   -1.51 ,  51.42 ,
@@ -40,7 +41,8 @@ dataset_coords <- tribble(
   "sao_paulo_homicides"          , "Sao Paulo, Brazil"       ,  -46.63 , -23.55 ,
   "tempe_opioid_calls"           , "Tempe, USA"              , -111.94 ,  33.43 ,
   "uttar_pradesh_murders"        , "Uttar Pradesh, India"    ,   80.95 ,  26.85 ,
-  "vancouver_thefts"             , "Vancouver, Canada"       , -123.12 ,  49.28
+  "vancouver_thefts"             , "Vancouver, Canada"       , -123.12 ,  49.28 ,
+  "yarra_dumping"                , "Yarra, Australia"        ,  145.00 , -37.80
 ) |>
   st_as_sf(coords = c("long", "lat"), crs = "EPSG:4326")
 
